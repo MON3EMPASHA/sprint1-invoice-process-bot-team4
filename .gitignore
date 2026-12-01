@@ -1,0 +1,26 @@
+# UiPath Studio generated/cache folders
+.local/
+.objects/
+.project/
+.settings/
+.tmh/
+.entities/
+.templates/
+.screenshots/
+**/.local/
+**/.objects/
+**/.project/
+**/.settings/
+**/.tmh/
+**/.entities/
+**/.templates/
+**/.screenshots/
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xlsm
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
